@@ -9,7 +9,7 @@
 区域截图 · 滚动长截图 · 轻标注 · 桌面贴图定格
 Windows 10 / 11 · .NET Framework 4.7.2+ · C# WinForms
 
-⬇ **[下载 v1.2.0](https://github.com/tr3ee4/JoshieStill/releases/tag/v1.2.0)**
+**[下载 Joshie Still](https://github.com/tr3ee4/JoshieStill/releases)**（最新：v1.2.1 预发布）
 
 ### 📬 反馈与联络 / Contact
 
