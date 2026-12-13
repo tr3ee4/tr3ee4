@@ -1,22 +1,47 @@
-## Hi, I'm tr3ee4 👋
+<div align="center">
 
-我做小而克制的本地工具 — Windows 与 Android，本地运行、不联网、不打扰。
-*I build small, restrained local-first utilities for Windows and Android — no accounts, no telemetry.*
+# 苦遲
 
-### 🛠 项目 / Projects
+**小而克制的本地工具**
+*Small, restrained local-first utilities for Windows & Android*
 
-**[Joshie Still](https://github.com/tr3ee4/JoshieStill)** — Windows 原生静帧工具
-区域截图 · 滚动长截图 · 轻标注 · 桌面贴图定格
-Windows 10 / 11 · .NET Framework 4.7.2+ · C# WinForms
+本地运行 · 不联网 · 不打扰
+*Local-first · Offline · No accounts, no telemetry*
 
-**[下载 Joshie Still](https://github.com/tr3ee4/JoshieStill/releases)**（最新：v1.2.1）
+</div>
 
-**[乌木堂 / Ebony Vault](https://github.com/tr3ee4/EbonyVault)** — 完全离线的 Android 密码管理器
-AES-256-GCM 本地加密 · 无联网权限 · 系统自动填充 · 快捷输入面板
-Android 9+ · Windows 桌面版（腾讯应用宝）· Kotlin
+---
 
-**[下载乌木堂](https://github.com/tr3ee4/EbonyVault/releases)**（最新：v1.2.0）
+## 项目 / Projects
 
-### 📬 反馈与联络 / Contact
+### [Joshie Still](https://github.com/tr3ee4/JoshieStill)
 
-欢迎反馈 Bug、建议与兼容性问题 — feedback is very welcome: tr3ee4@gmail.com
+Windows 原生静帧工具——区域截图、滚动长截图、轻标注、桌面贴图定格，输出图像默认剥离 EXIF。
+
+*A native Windows still-frame tool — region and scrolling screenshots, light annotation, desktop pinning. Exported images strip EXIF by default.*
+
+`Windows 10 / 11` · `.NET Framework 4.7.2+` · `C# WinForms` · [下载 / Download](https://github.com/tr3ee4/JoshieStill/releases)（v1.2.1）
+
+### [乌木堂 · Ebony Vault](https://github.com/tr3ee4/EbonyVault)
+
+完全离线的 Android 密码管理器——AES-256-GCM 加密本地密码库，主密码经 PBKDF2-HMAC-SHA256 派生，无联网权限，支持生物识别解锁、系统自动填充与离线恢复。
+
+*A fully offline Android password manager — AES-256-GCM encrypted local vault, PBKDF2-HMAC-SHA256 key derivation, no internet permission, with biometric unlock, system autofill and offline recovery.*
+
+`Android 9+` · `Kotlin` · [下载 / Download](https://github.com/tr3ee4/EbonyVault/releases)（v1.2.0）
+
+---
+
+## 原则 / Principles
+
+- **本地优先**——数据留在自己的设备上，不经过任何服务器
+- **离线可用**——不依赖账号，不依赖网络
+- **克制**——小体积、少权限、不打扰
+
+*Local-first — your data stays on your device. Offline-capable — no accounts, no servers. Restrained — small, few permissions, no noise.*
+
+---
+
+<div align="center">
+<sub>反馈与联络 / Feedback — tr3ee4@gmail.com</sub>
+</div>
