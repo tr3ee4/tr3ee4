@@ -5,8 +5,8 @@
 **小而克制的本地工具**
 *Small, restrained local-first utilities for Windows & Android*
 
-本地运行 · 不联网 · 不打扰
-*Local-first · Offline · No accounts, no telemetry*
+本地运行 · 不依赖网络 · 不打扰
+*Local-first · Works offline · No accounts, no telemetry*
 
 </div>
 
