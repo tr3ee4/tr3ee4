@@ -30,6 +30,14 @@ Windows 原生静帧工具——区域截图、滚动长截图、轻标注、桌
 
 `Android 9+` · `Kotlin` · [下载 / Download](https://github.com/tr3ee4/EbonyVault/releases)（v1.2.0）
 
+### [Orbit Rules](https://github.com/tr3ee4/Orbit-Rules)
+
+Shadowrocket 分流规则——9 套预设配置、894 个域名、16 份分类规则表。不含节点与凭据，只做分流；沿用系统 DNS，不装证书、不解密。
+
+*Shadowrocket routing rules — 9 preset profiles, 894 domains, 16 categorized rule tables. No nodes or credentials, routing only; system DNS, no certificates, no HTTPS interception.*
+
+`iOS · Shadowrocket` · [下载 / Download](https://github.com/tr3ee4/Orbit-Rules/releases)（v1.0.0-rc.1）· [在线选择器 / Selector](https://tr3ee4.github.io/Orbit-Rules/)
+
 ---
 
 ## 原则 / Principles
