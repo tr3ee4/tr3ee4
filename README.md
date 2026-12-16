@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <img alt="苦遲 — 小而克制的本地工具" src="assets/hero-light.png">
-</picture>
+<img alt="苦遲 — 小而克制的本地工具" src="assets/hero-light.png">
 
 <div align="center">
 
@@ -14,24 +11,15 @@
 <sub>PROJECTS — 项目</sub>
 
 <a href="https://github.com/tr3ee4/JoshieStill">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-joshie-dark.png">
-  <img alt="Joshie Still — Windows 原生静帧工具" src="assets/card-joshie-light.png">
-</picture>
+<img alt="Joshie Still — Windows 原生静帧工具" src="assets/card-joshie-light.png">
 </a>
 
 <a href="https://github.com/tr3ee4/EbonyVault">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-ebony-dark.png">
-  <img alt="乌木堂 Ebony Vault — 完全离线的 Android 密码管理器" src="assets/card-ebony-light.png">
-</picture>
+<img alt="乌木堂 Ebony Vault — 完全离线的 Android 密码管理器" src="assets/card-ebony-light.png">
 </a>
 
 <a href="https://github.com/tr3ee4/Orbit-Rules">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-orbit-dark.png">
-  <img alt="Orbit Rules — Shadowrocket 分流规则" src="assets/card-orbit-light.png">
-</picture>
+<img alt="Orbit Rules — Shadowrocket 分流规则" src="assets/card-orbit-light.png">
 </a>
 
 ---
