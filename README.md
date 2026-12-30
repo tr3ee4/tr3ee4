@@ -1,80 +1,97 @@
-<img alt="苦遲 Tool Notes — 2026 年 12 月期，本地工具观察" src="assets/cover-2026-report-light.png">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
+  <img alt="苦遲 — quiet tools." src="assets/cover-light.svg" width="100%">
+</picture>
 
-<sub>ISSUE 2026.12 · 28 DECEMBER 2026 · PROFILE EDITION</sub>
+<br>
 
-## 摘要 — Abstract
+<sub>NO. 2026.12 · TOOL INDEX · LOCAL-FIRST / OFFLINE-CAPABLE / QUIET</sub>
 
-本期记录三件仍在维护的工具：静帧、密码保管与网络分流。共同方法不是增加功能，而是减少依赖、权限与噪声。
+四件仍在维护的小工具，从桌面、手机到网络网关。少一些依赖，少要一点权限，少打扰人。
 
-*Three maintained utilities, examined through one question: how little can software ask of its user?*
+*Four quiet utilities built on one premise: ask less, stay local, leave no noise.*
 
-| 研究对象 | 运行平台 | Orbit 域名 | 规则表 |
-| ---: | ---: | ---: | ---: |
-| 03 | 03 | 1,668 | 23 |
+---
 
-## 目录 — Contents
+### 目录 · Index
 
-| Exhibit | 研究对象 | 类别 | 版本 | 页 |
-| --- | --- | --- | --- | ---: |
-| 01 | [Joshie Still](https://github.com/tr3ee4/JoshieStill) | 静帧工具 | `v1.2.1` | 02 |
-| 02 | [乌木堂 Ebony Vault](https://github.com/tr3ee4/EbonyVault) | 离线密码保管 | `v1.2.0` | 03 |
-| 03 | [Orbit Rules](https://github.com/tr3ee4/Orbit-Rules) | 分流规则 | `v1.0.0-rc.3` | 04 |
+| No. | 工具 | 方向 | 平台 | 版本 |
+| :--- | :--- | :--- | :--- | ---: |
+| `01` | [Joshie Still](https://github.com/tr3ee4/JoshieStill) | 静帧工具 | Windows | `v1.2.1` |
+| `02` | [乌木堂 Ebony Vault](https://github.com/tr3ee4/EbonyVault) | 离线密码库 | Android | `v1.2.0` |
+| `03` | [Orbit Rules](https://github.com/tr3ee4/Orbit-Rules) | 分流规则 | iOS · Shadowrocket | `v1.0.0-rc.3` |
+| `04` | [nexus-proxy](https://github.com/tr3ee4/nexus-proxy) | 网关代理控制器 | OpenWrt | `v2.0.0_beta1-r2` |
 
-## Exhibit 01 — Joshie Still
+---
+
+### 01 · [Joshie Still](https://github.com/tr3ee4/JoshieStill)
+
+> 把截图从一次性动作，变成可停留、可标注、可复看的静帧。
 
 <a href="https://github.com/tr3ee4/JoshieStill">
-<img alt="Exhibit 01 Joshie Still v1.2.1 — Windows 静帧工具关键数据" src="assets/exhibit-01-joshie-2026-report-light.png">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-01-dark.svg">
+    <img alt="Joshie Still — 静帧工具示意" src="assets/exhibit-01-light.svg" width="100%">
+  </picture>
 </a>
 
-**核心判断** — 把截图从一次性动作变成可停留、可标注、可复看的静帧。
+Windows 10/11 · `.NET Framework 4.7.2+` · 区域截图 / 滚动长截图 / 轻标注 / 桌面贴图<br>
+<sub>导出默认剥离 EXIF。</sub>
 
-| Version | Platform | Runtime | Coverage |
-| --- | --- | --- | --- |
-| `v1.2.1` | Windows 10 / 11 | .NET Framework 4.7.2+ | 区域截图 · 滚动长截图 · 轻标注 · 桌面贴图 |
+### 02 · [乌木堂 Ebony Vault](https://github.com/tr3ee4/EbonyVault)
 
-<sub>注：输出图像默认剥离 EXIF；隐私处理发生在导出环节。</sub>
-
-## Exhibit 02 — 乌木堂 Ebony Vault
+> 密码库只留在自己的设备上，密钥也留在自己手里。
 
 <a href="https://github.com/tr3ee4/EbonyVault">
-<img alt="Exhibit 02 乌木堂 Ebony Vault v1.2.0 — 完全离线 Android 密码管理器关键数据" src="assets/exhibit-02-ebony-2026-report-light.png">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-02-dark.svg">
+    <img alt="乌木堂 Ebony Vault — 离线密码库示意" src="assets/exhibit-02-light.svg" width="100%">
+  </picture>
 </a>
 
-**核心判断** — 密码库只留在自己的设备上，不以云端便利交换控制权。
+Android 9+ · `AES-256-GCM` · 无联网权限<br>
+<sub>请单独备份并妥善保管恢复材料。</sub>
 
-| Version | Platform | Encryption | Network |
-| --- | --- | --- | --- |
-| `v1.2.0` | Android 9+ | AES-256-GCM | 无联网权限 |
+### 03 · [Orbit Rules](https://github.com/tr3ee4/Orbit-Rules)
 
-<sub>注：离线并不等于无需备份；恢复材料仍应由使用者独立保管。</sub>
-
-## Exhibit 03 — Orbit Rules
+> 只做分流。规则决定流量去向，节点与凭据由你保管。
 
 <a href="https://github.com/tr3ee4/Orbit-Rules">
-<img alt="Exhibit 03 Orbit Rules v1.0.0-rc.3 — Shadowrocket 分流规则关键数据" src="assets/exhibit-03-orbit-2026-report-light.png">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-03-dark.svg">
+    <img alt="Orbit Rules — 分流规则示意" src="assets/exhibit-03-light.svg" width="100%">
+  </picture>
 </a>
 
-**核心判断** — 只做分流，不含节点与凭据；边界保持单一。
+iOS · Shadowrocket · `9` 套预设 · `1,668` 域名 · `23` 规则表<br>
+<sub>候选版，尚待 iOS 真机验证。</sub>
 
-| Version | Platform | Coverage | Status |
-| --- | --- | --- | --- |
-| `v1.0.0-rc.3` | iOS · Shadowrocket | 9 套预设 · 1,668 个域名 · 23 份规则表 | 尚待 iOS 真机验证 |
+### 04 · [nexus-proxy](https://github.com/tr3ee4/nexus-proxy)
 
-<sub>注：当前为候选版本；真机验证完成前，结论保持保留。</sub>
+> 网关配置改动后，独立守护进程在异常时自动回滚。
 
-## 方法论 — Methodology
+<a href="https://github.com/tr3ee4/nexus-proxy">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-04-dark.svg">
+    <img alt="nexus-proxy — 网关代理控制器示意" src="assets/exhibit-04-light.svg" width="100%">
+  </picture>
+</a>
+
+OpenWrt 25.12 · Rust + Svelte · 独立回滚守护 · `x86_64 / aarch64_generic`<br>
+<sub>预发布版，尚待实体路由器试装验证。</sub>
+
+---
+
+### 原则 · Principles
 
 | 本地优先 | 离线可用 | 克制 |
-| --- | --- | --- |
-| 数据留在自己的设备上 | 不依赖账号与网络 | 小体积、少权限、不打扰 |
+| :--- | :--- | :--- |
+| 数据留在自己的设备上 | 核心功能可在本地运行 | 小体积、少权限、不打扰 |
 | *Local-first* | *Offline-capable* | *Restrained* |
-
-## 来源与说明 — Sources & notes
-
-版本、平台与覆盖范围以各项目仓库的当前公开版本为准。本页借用研究报告的版式语言记录产品观察，不涉及证券、基金或收益判断。
 
 ---
 
 <div align="center">
-<sub>反馈 / Feedback — <a href="mailto:tr3ee4@gmail.com">tr3ee4@gmail.com</a></sub>
+<sub>
+联系 / Contact — <a href="mailto:tr3ee4@gmail.com">tr3ee4@gmail.com</a></sub>
 </div>
