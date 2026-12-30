@@ -9,6 +9,7 @@
       <circle cx="1" cy="1" r="0.85" fill="#E8E3DA" fill-opacity="0.055"/>
     </pattern>
   </defs>
+  <rect width="100%" height="100%" fill="#0D1117"/>
 
   <!-- Subtle architectural dot field inside the plate margins (transparent outer canvas) -->
   <rect x="48" y="64" width="1104" height="232" fill="url(#cover-grid-dark)"/>
