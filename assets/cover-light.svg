@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="苦遲 — quiet tools.">
+  <defs>
+    <style>
+      .sans { font-family: "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei UI","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+      .serif-i { font-family: "Iowan Old Style","Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif; font-style: italic; }
+      .mono { font-family: "SF Mono",ui-monospace,"Cascadia Mono","Consolas","Liberation Mono",monospace; }
+    </style>
+    <pattern id="cover-grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#161614" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <!-- Subtle architectural dot field inside the plate margins (transparent outer canvas) -->
+  <rect x="48" y="64" width="1104" height="232" fill="url(#cover-grid-light)"/>
+
+  <!-- Outer registration marks -->
+  <g stroke="#161614" stroke-opacity="0.28" stroke-width="0.9">
+    <line x1="18" y1="24" x2="30" y2="24"/>
+    <line x1="24" y1="18" x2="24" y2="30"/>
+  </g>
+  <g stroke="#161614" stroke-opacity="0.28" stroke-width="0.9">
+    <line x1="1170" y1="24" x2="1182" y2="24"/>
+    <line x1="1176" y1="18" x2="1176" y2="30"/>
+  </g>
+  <g stroke="#161614" stroke-opacity="0.28" stroke-width="0.9">
+    <line x1="18" y1="336" x2="30" y2="336"/>
+    <line x1="24" y1="330" x2="24" y2="342"/>
+  </g>
+  <g stroke="#161614" stroke-opacity="0.28" stroke-width="0.9">
+    <line x1="1170" y1="336" x2="1182" y2="336"/>
+    <line x1="1176" y1="330" x2="1176" y2="342"/>
+  </g>
+
+  <!-- Top hairline rule and micro masthead -->
+  <line x1="48" y1="50.5" x2="1152" y2="50.5" stroke="#161614" stroke-opacity="0.14" stroke-width="1"/>
+  <rect x="48" y="29" width="6" height="6" fill="#8C3B32"/>
+  <text x="64" y="36" class="mono" font-size="11" letter-spacing="2.4" fill="#4A4944">KUCHI &#183; TOOL INDEX</text>
+  <text x="1152" y="36" text-anchor="end" class="mono" font-size="11" letter-spacing="2.2" fill="#7A7972">NO. 2026.12</text>
+
+  <!-- Left Hero Zone -->
+  <text x="48" y="92" class="mono" font-size="10.5" letter-spacing="2.2" fill="#7A7972">INDEPENDENT SOFTWARE  /  本地工具图录</text>
+
+  <text x="46" y="180" class="sans" font-size="84" font-weight="600" letter-spacing="4" fill="#161614">苦遲</text>
+  <text x="50" y="246" class="serif-i" font-size="60" font-weight="400" letter-spacing="-1.2" fill="#161614">quiet tools.</text>
+
+  <text x="50" y="286" class="sans" font-size="14" letter-spacing="1.2" fill="#7A7972">小而克制，本地运行，不打扰。</text>
+
+  <!-- Vertical editorial divider -->
+  <line x1="726.5" y1="74" x2="726.5" y2="288" stroke="#161614" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Right Zone: Architectural Proportion Diagram and 4-Item Index -->
+  <g>
+    <text x="760" y="92" class="mono" font-size="10" letter-spacing="2.2" fill="#7A7972">FIG. 00 &#8212; COLLECTION</text>
+
+    <rect x="760" y="112" width="392" height="108" fill="#161614" fill-opacity="0.024" stroke="#161614" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="896.5" y1="112" x2="896.5" y2="220" stroke="#161614" stroke-opacity="0.14" stroke-width="1"/>
+    <circle cx="828" cy="166" r="34" fill="none" stroke="#161614" stroke-opacity="0.28" stroke-width="0.9"/>
+    <circle cx="828" cy="166" r="19" fill="none" stroke="#161614" stroke-opacity="0.14" stroke-width="0.9" stroke-dasharray="2.5 3.5"/>
+    <line x1="784" y1="166.5" x2="872" y2="166.5" stroke="#161614" stroke-opacity="0.14" stroke-width="0.9"/>
+    <line x1="828.5" y1="122" x2="828.5" y2="210" stroke="#161614" stroke-opacity="0.14" stroke-width="0.9"/>
+    <circle cx="828" cy="166" r="2.6" fill="#8C3B32"/>
+
+    <!-- Optically balanced 4-row index inside right box (top/bottom margins symmetrical) -->
+    <g transform="translate(918, 132)">
+      <text x="0" y="0" class="mono" font-size="9.5" letter-spacing="1.4" fill="#7A7972">01</text>
+      <text x="26" y="0" class="mono" font-size="9.5" letter-spacing="1.5" fill="#4A4944">STILL FRAME</text>
+      <text x="210" y="0" text-anchor="end" class="mono" font-size="9" letter-spacing="1.2" fill="#7A7972">WIN</text>
+
+      <line x1="0" y1="10" x2="210" y2="10" stroke="#161614" stroke-opacity="0.14" stroke-width="0.75"/>
+
+      <text x="0" y="25" class="mono" font-size="9.5" letter-spacing="1.4" fill="#7A7972">02</text>
+      <text x="26" y="25" class="mono" font-size="9.5" letter-spacing="1.5" fill="#4A4944">LOCAL VAULT</text>
+      <text x="210" y="25" text-anchor="end" class="mono" font-size="9" letter-spacing="1.2" fill="#7A7972">AND</text>
+
+      <line x1="0" y1="35" x2="210" y2="35" stroke="#161614" stroke-opacity="0.14" stroke-width="0.75"/>
+
+      <text x="0" y="50" class="mono" font-size="9.5" letter-spacing="1.4" fill="#7A7972">03</text>
+      <text x="26" y="50" class="mono" font-size="9.5" letter-spacing="1.5" fill="#4A4944">RULE SETS</text>
+      <text x="210" y="50" text-anchor="end" class="mono" font-size="9" letter-spacing="1.2" fill="#7A7972">IOS</text>
+
+      <line x1="0" y1="60" x2="210" y2="60" stroke="#161614" stroke-opacity="0.14" stroke-width="0.75"/>
+
+      <text x="0" y="75" class="mono" font-size="9.5" letter-spacing="1.4" fill="#7A7972">04</text>
+      <text x="26" y="75" class="mono" font-size="9.5" letter-spacing="1.5" fill="#4A4944">EDGE PROXY</text>
+      <text x="210" y="75" text-anchor="end" class="mono" font-size="9" letter-spacing="1.2" fill="#7A7972">WRT</text>
+    </g>
+
+    <!-- Aligned global rhythm strip -->
+    <g transform="translate(760, 244)">
+      <text x="0" y="20" class="mono" font-size="22" font-weight="500" fill="#161614">04</text>
+      <text x="0" y="40" class="mono" font-size="9" letter-spacing="1.6" fill="#7A7972">UTILITIES</text>
+
+      <line x1="94.5" y1="4" x2="94.5" y2="42" stroke="#161614" stroke-opacity="0.14" stroke-width="1"/>
+
+      <text x="114" y="20" class="mono" font-size="22" font-weight="500" fill="#161614">04</text>
+      <text x="114" y="40" class="mono" font-size="9" letter-spacing="1.6" fill="#7A7972">PLATFORMS</text>
+
+      <line x1="212.5" y1="4" x2="212.5" y2="42" stroke="#161614" stroke-opacity="0.14" stroke-width="1"/>
+
+      <text x="232" y="20" class="mono" font-size="22" font-weight="500" fill="#161614">100<tspan font-size="13" fill="#7A7972">%</tspan></text>
+      <text x="232" y="40" class="mono" font-size="9" letter-spacing="1.6" fill="#7A7972">LOCAL-FIRST</text>
+    </g>
+  </g>
+
+  <!-- Bottom hairline rule and coordinate colophon -->
+  <line x1="48" y1="308.5" x2="1152" y2="308.5" stroke="#161614" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="48" y="330" class="mono" font-size="10" letter-spacing="2.2" fill="#7A7972">LOCAL-FIRST  &#183;  OFFLINE-CAPABLE  &#183;  RESTRAINED</text>
+  <text x="1152" y="330" text-anchor="end" class="mono" font-size="10" letter-spacing="2.2" fill="#7A7972">TR3EE4  /  EDITION 2026</text>
+</svg>
